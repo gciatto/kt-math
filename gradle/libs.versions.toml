@@ -11,7 +11,7 @@ big-math = "ch.obermuhlner:big-math:2.3.2"
 
 [plugins]
 kover = "org.jetbrains.kotlinx.kover:0.9.11"
-gitSemVer = "org.danilopianini.git-sensitive-semantic-versioning:7.3.3"
+gitSemVer = "org.danilopianini.git-sensitive-semantic-versioning:7.3.7"
 ktMpp-bugFinder = { id = "io.github.gciatto.kt-mpp.bug-finder", version.ref = "ktMpp" }
 ktMpp-documentation = { id = "io.github.gciatto.kt-mpp.documentation", version.ref = "ktMpp" }
 ktMpp-linter = { id = "io.github.gciatto.kt-mpp.linter", version.ref = "ktMpp" }
